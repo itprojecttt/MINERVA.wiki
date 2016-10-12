@@ -1,5 +1,5 @@
 This page allows user to login or register for a new user.    
-
+[[images/Login or Register.png]]
 
 To login, user should see the right side of the page and fill out the username and password and click login. The credentials will be checked and if it is correct, user will be redirected to a logged in page.  
   
