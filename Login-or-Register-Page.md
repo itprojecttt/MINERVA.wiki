@@ -11,3 +11,6 @@ In the first sprint, we have not created a function that helps users create a ne
 To register for an account, user should see the left side of the page and fill out the needed information to create an account. Once done, click on the register button so that the user's data is registered to our database and the user will be redirected to the logged in page.  
   
 ![](https://github.com/itprojecttt/MINERVA/blob/master/images/Register.png)
+  
+Once logged in, a menu will be shown to access our program features.
+![](https://github.com/itprojecttt/MINERVA/blob/master/images/Logged_in_menu.png)
